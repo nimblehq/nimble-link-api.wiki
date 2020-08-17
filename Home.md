@@ -153,3 +153,33 @@ Response:
 > - **401** _Unauthorized_
 > - **404** _Not Found_
 > - **204** _No Content_
+
+# PATCH `/api/v1/links/:id`
+
+Headers:
+> - `Authorization: Bearer <access_token>`
+> - `Content-Type: application/json`
+
+Parameters:
+> - `alias`
+> - `password`
+
+Response:
+> - **401** _Unauthorized_
+> - **422** _Unprocessable Entity_
+> - **400** _Bad Request_
+> - **200** _OK_
+
+
+```json
+{
+  "id": 14,
+  "created_at": "2020-08-14T22:39:24.147855+07:00",
+  "updated_at": "2020-08-14T22:39:24.147855+07:00",
+  "deleted_at": null,
+  "original_url": "https://google.com",
+  "alias": "ZTJiNW",
+  "password": "",
+  "user_id": 1
+}
+```
