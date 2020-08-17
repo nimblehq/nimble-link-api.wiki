@@ -1,5 +1,8 @@
 # nimblelink-backend API docs
 
+# Base URL
+- https://backend.namtx.dev
+
 # POST `/auth/storeauthcode`
 Headers: 
 > - `Content-Type: application/x-www-form-urlencoded`
@@ -78,7 +81,7 @@ Response:
 }
 ```
 
-# POST `/links`
+# POST `/api/v1/links`
 
 Headers:
 > - `Authorization: Bearer <access_token>`
@@ -109,7 +112,7 @@ Response:
 }
 ```
 
-# GET `/links`
+# GET `/api/v1/links`
 Headers:
 > - `Authorization: Bearer <access_token>`
 
@@ -142,7 +145,7 @@ Response:
 ]
 ```
 
-# DELETE `/links/:id`
+# DELETE `/api/v1/links/:id`
 Headers
 > - `Authorization: Bearer <access_token>`
 
